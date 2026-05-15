@@ -1,4 +1,4 @@
-# TinyWorld AI — Offline OCR System (PyTorch Edition)
+# TinyWorld AI — Offline OCR System 
 
 > World-class AI that fits inside 10 MB. Fully offline text extraction from images and scanned documents.
 
